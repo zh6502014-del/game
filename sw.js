@@ -1,11 +1,14 @@
 /* Nightfall Duel service worker (PWA).
-   - /assets/ media: cache-first; each file is revalidated once per service-worker lifetime so replaced art still arrives.
-   - Pages (HTML): network-first, cached copy when offline.
+   - /assets/ media: cache-first; a file is re-checked (conditional request) at most once per service-worker lifetime and not at all within 30 min of its last fetch, so replaced art still arrives.
+   - Pages (HTML): network-first; the cached copy is used when offline or when the network has not answered within 2.5 s.
    - src/ JS/CSS and the manifest: cached by full URL (their ?v= changes when content changes), so the app opens offline. */
-const CACHE = 'nd-assets-art-canon-20261014';
-const SHELL = 'nd-shell-20261020';
-const SHELL_PRECACHE = ['./', 'index.html', 'story.html', 'duel.html', 'manifest.webmanifest'];
+const CACHE = 'nd-v1-assets-art-canon-20261014';
+const SHELL = 'nd-v1-shell-20261118b';
+const SHELL_PRECACHE = ['./', 'index.html', 'manifest.webmanifest'];
 const revalidated = new Set();
+const SLOW_NAV_MS = 2500;            // cached HTML is used if the network has not answered by then
+const FRESH_MS = 30 * 60 * 1000;     // an /assets/ file fetched in the last 30 min is not re-checked (this worker restarts often and forgets `revalidated`)
+const ageOf = res => { const d = Date.parse(res.headers.get('date') || ''); return isFinite(d) ? Date.now() - d : Infinity; };
 
 self.addEventListener('install', event => {
   self.skipWaiting();
@@ -13,8 +16,8 @@ self.addEventListener('install', event => {
 });
 self.addEventListener('activate', event => event.waitUntil((async () => {
   for (const key of await caches.keys()) {
-    if (key.startsWith('nd-assets-') && key !== CACHE) await caches.delete(key);
-    if (key.startsWith('nd-shell-') && key !== SHELL) await caches.delete(key);
+    if (key.startsWith('nd-v1-assets-') && key !== CACHE) await caches.delete(key);
+    if (key.startsWith('nd-v1-shell-') && key !== SHELL) await caches.delete(key);
   }
   await self.clients.claim();
 })()));
@@ -32,12 +35,18 @@ self.addEventListener('fetch', event => {
 
 async function page(req) {
   const cache = await caches.open(SHELL);
-  try {
-    const res = await fetch(req);
-    if (res.ok && res.status === 200) { try { await cache.put(req, res.clone()); } catch (e) { /* quota */ } }
+  const cached = await cache.match(req, { ignoreSearch: true });
+  const net = fetch(req).then(res => {
+    if (res.ok && res.status === 200) cache.put(req, res.clone()).catch(() => { /* quota */ });
     return res;
+  });
+  net.catch(() => {});   // the network copy may lose the race below; never leave a rejected promise unhandled
+  try {
+    // Fresh page when the link answers; on a slow link open the cached page after SLOW_NAV_MS (the network copy still refreshes the cache for next time).
+    if (!cached) return await net;
+    return await Promise.race([net, new Promise(r => setTimeout(() => r(cached), SLOW_NAV_MS))]);
   } catch (e) {
-    return (await cache.match(req, { ignoreSearch: true })) || (await cache.match('index.html')) || Response.error();
+    return cached || (await cache.match('index.html')) || Response.error();
   }
 }
 
@@ -51,7 +60,9 @@ async function shell(req) {
 }
 
 async function fromNetwork(key, cache) {
-  const res = await fetch(key);
+  // 'no-cache' = conditional request (ETag/If-None-Match): an unchanged file costs a tiny 304 instead of a full re-download,
+  // which matters on GitHub Pages because this worker restarts often and forgets `revalidated`.
+  const res = await fetch(key, { cache: 'no-cache' });
   if (res.ok && res.status === 200) { try { await cache.put(key, res.clone()); } catch (e) { /* quota */ } }
   return res;
 }
@@ -76,7 +87,7 @@ async function handle(req, url, event) {
   try {
     const hit = await cache.match(key);
     if (hit) {
-      if (!revalidated.has(key)) {
+      if (!revalidated.has(key) && ageOf(hit) > FRESH_MS) {
         revalidated.add(key);
         event.waitUntil(fromNetwork(key, cache).catch(() => {}));
       }
