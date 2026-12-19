@@ -1,0 +1,2121 @@
+{
+  "version": 1,
+  "archiveSha256": "643fc61bf025da0720f3ae79466771cfe11ca725b3984dce6002330f628167eb",
+  "totalBytes": 42531929,
+  "files": [
+    {
+      "path": "docs/archive/agents-history/2026-09-25-ART-UI.md",
+      "bytes": 17875,
+      "sha256": "7ca3fb58bc6c83a149d813097c7db9fa36486ea993c26df68fadfb977ace3445",
+      "mode": 420,
+      "mtime_ns": 1790575490490356831
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-ENGINEER.md",
+      "bytes": 7976,
+      "sha256": "9d0e4d7a737d0f7feb8c8fb8ba83ced682788f8d5c5ff45481d44ca7d908f348",
+      "mode": 420,
+      "mtime_ns": 1790575490484277905
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-FX-AUDIO.md",
+      "bytes": 18030,
+      "sha256": "be42bc07866fbbc7dfd534796452911038a1a59e2fc46055e8033fb7df194b88",
+      "mode": 420,
+      "mtime_ns": 1790575490487013826
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-GAME-TREE.md",
+      "bytes": 16157,
+      "sha256": "adb3ec6d8956a1486f12f1a8c65c2b986bd363773bca978e76f8b35e7118d21f",
+      "mode": 384,
+      "mtime_ns": 1790580778587121758
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-PRODUCT.md",
+      "bytes": 4076,
+      "sha256": "f7f5736a47414b59849d88183e9079edb634db19805b4f4b0a387ad610aaea2f",
+      "mode": 420,
+      "mtime_ns": 1790575490485522074
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-README.md",
+      "bytes": 2971,
+      "sha256": "1d916f603b61f4aefe65f860654f783ee3dfb963a4e3b7ae75e6f9352f5322cd",
+      "mode": 420,
+      "mtime_ns": 1790575490487843160
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-STORY.md",
+      "bytes": 15341,
+      "sha256": "9b5a9f4f29bd6ec3e16c72cc4101551782a5e6b6462a4bf37a7bd3a4eae8301a",
+      "mode": 384,
+      "mtime_ns": 1790580778584587464
+    },
+    {
+      "path": "docs/archive/agents-history/2026-09-25-WORKBOARD.md",
+      "bytes": 51758,
+      "sha256": "35eadbffb3b01377c466e17ced2101774ca8b23c93b33ff77d42f15714248ad9",
+      "mode": 384,
+      "mtime_ns": 1790580778591360499
+    },
+    {
+      "path": "docs/archive/basic-art-003.md",
+      "bytes": 3040,
+      "sha256": "7761a72e2ac4b0af5676638b028703ea0bf8c9e6d3d6dcf05aa69dbea2c6a751",
+      "mode": 420,
+      "mtime_ns": 1790575490409573882
+    },
+    {
+      "path": "docs/archive/card-back-004.md",
+      "bytes": 3193,
+      "sha256": "fdafed32d8f7d9b66f60b3419e224bece3553dbf25bb9b6e3310da67fffa896c",
+      "mode": 420,
+      "mtime_ns": 1790575490422118192
+    },
+    {
+      "path": "docs/archive/design/STORY-DIALOGUE-010-narrative.md",
+      "bytes": 14406,
+      "sha256": "c8fd1eae4b3269156aaf58c31a7ea1f23d09dcc92c24daae23948c32eeca0df6",
+      "mode": 420,
+      "mtime_ns": 1790575490459384037
+    },
+    {
+      "path": "docs/archive/design/STORY-DIALOGUE-010.md",
+      "bytes": 7671,
+      "sha256": "2083c0e2c0e30e0867d4e5e09a49c8fb4e66be9ef5bd852e10e55382cf024b83",
+      "mode": 420,
+      "mtime_ns": 1790575490470059135
+    },
+    {
+      "path": "docs/archive/design/STORY-DIALOGUE-011-research.md",
+      "bytes": 13308,
+      "sha256": "c75574691bae2a401476e727e4e0fe820ec9bd87ffe1d5ba3e03cdc606202eea",
+      "mode": 420,
+      "mtime_ns": 1790575490465391504
+    },
+    {
+      "path": "docs/archive/design/STORY-INTERACT-012.md",
+      "bytes": 11052,
+      "sha256": "e591f3c92a5edbfb8e72033fe922f7f7bbf86be9c28c9774382a3a680d29f7ad",
+      "mode": 420,
+      "mtime_ns": 1790575490476628853
+    },
+    {
+      "path": "docs/archive/design/STORY-MAP-ART-015.md",
+      "bytes": 6912,
+      "sha256": "761733cffd2322192c007c524401891aea1bb415d8ac7b2fdf53aefe91ca70d1",
+      "mode": 384,
+      "mtime_ns": 1791558231060774034
+    },
+    {
+      "path": "docs/archive/design/STORY-READING-014-narrative.md",
+      "bytes": 13422,
+      "sha256": "111d992e59e2ede67299308c28061ea3cb925ec1fa0f8425dece97aaca64cbc8",
+      "mode": 420,
+      "mtime_ns": 1790575490468902925
+    },
+    {
+      "path": "docs/archive/design/STORY-READING-014-ui-plan.md",
+      "bytes": 15559,
+      "sha256": "32c3408ac21c71d737866234e5b3ec0f6693332037d62bf762650569d5724fdf",
+      "mode": 420,
+      "mtime_ns": 1790575490461757873
+    },
+    {
+      "path": "docs/archive/design/STORY-READING-014.md",
+      "bytes": 10205,
+      "sha256": "d532dbd969e162774c8ac35defb7b4bfcebaf9dac74a0eb0d230f836eb105e22",
+      "mode": 420,
+      "mtime_ns": 1790575490455741531
+    },
+    {
+      "path": "docs/archive/design/STORY-RELAY-017.md",
+      "bytes": 2533,
+      "sha256": "846b857db871e7c171821d5d1e2cabf184877db386b5f4c2bd3553e857c9f98e",
+      "mode": 420,
+      "mtime_ns": 1790575490477602479
+    },
+    {
+      "path": "docs/archive/design/STORY-ROUTE-013-IMPLEMENT.md",
+      "bytes": 1116,
+      "sha256": "612ef8b6db260618663d943e0904e486b9dae230cd08e7ea2cadc73068a8a12a",
+      "mode": 420,
+      "mtime_ns": 1790575490460418413
+    },
+    {
+      "path": "docs/archive/design/STORY-ROUTE-013-game-design.md",
+      "bytes": 8591,
+      "sha256": "202ac29732696665c04f9697872a7ed9344fd426dfe652dfb3faf710ff4ada17",
+      "mode": 420,
+      "mtime_ns": 1790575490462965917
+    },
+    {
+      "path": "docs/archive/design/STORY-ROUTE-013-story-fit.md",
+      "bytes": 8391,
+      "sha256": "a9d1f7aa7a7122ca31ee7420f44d0e4ae8989cb1209cbf255fcf0321951bd018",
+      "mode": 420,
+      "mtime_ns": 1790575490458072077
+    },
+    {
+      "path": "docs/archive/design/STORY-ROUTE-013.md",
+      "bytes": 5154,
+      "sha256": "500d7d960436d9063915755f16ed5dc9792166016384f475a752d6df2f35b812",
+      "mode": 420,
+      "mtime_ns": 1790575490467664007
+    },
+    {
+      "path": "docs/archive/design/STORY-SKIN-016.md",
+      "bytes": 6164,
+      "sha256": "339550849f36ca45de93517c8e2f068b7b3083543e6272ac0036c84877b18999",
+      "mode": 420,
+      "mtime_ns": 1790575490466580755
+    },
+    {
+      "path": "docs/archive/design/UI-CLARITY-009-art-review.md",
+      "bytes": 15250,
+      "sha256": "664341c787f022c81e728743fb602e27de793e71f8fb489ff56e2629523b0f71",
+      "mode": 384,
+      "mtime_ns": 1790580778567133451
+    },
+    {
+      "path": "docs/archive/design/UI-CLARITY-009.md",
+      "bytes": 6130,
+      "sha256": "2945b725b3628044ea72376f9e2186399b8823501c23dccb1da0ba7f57433567",
+      "mode": 384,
+      "mtime_ns": 1790580778564606740
+    },
+    {
+      "path": "docs/archive/design/WORKFLOW-EFFICIENCY-004.md",
+      "bytes": 5334,
+      "sha256": "541aea157300def553837beab5869d6700af56c771c892408d43d0f6aaee6e7d",
+      "mode": 420,
+      "mtime_ns": 1791558171821821672
+    },
+    {
+      "path": "docs/archive/design/WORLD-CORE-001-story-discussion.md",
+      "bytes": 9007,
+      "sha256": "96b406ffe2616f5709ceae2eff9c290adac3e632b7efe1a7d911b680efa67d8f",
+      "mode": 384,
+      "mtime_ns": 1791558171823247044
+    },
+    {
+      "path": "docs/archive/drag-ui-005.md",
+      "bytes": 3374,
+      "sha256": "fce6b1a51525c29b8d5c5f14f04e8580057dcd9b32a581b6f79741b6bad01e5b",
+      "mode": 384,
+      "mtime_ns": 1790580778571514360
+    },
+    {
+      "path": "docs/archive/engineering-review-001.md",
+      "bytes": 11917,
+      "sha256": "579782602cdb3764c4f9abc866a5bcb29851a0921626afd436e3c397fc969419",
+      "mode": 384,
+      "mtime_ns": 1791366735406401732
+    },
+    {
+      "path": "docs/archive/fx-jobs-006.md",
+      "bytes": 4313,
+      "sha256": "46c0243f014355d482541899eb15fa7db3cfb9be5d3cfdf1d1578f919f96dd96",
+      "mode": 384,
+      "mtime_ns": 1790580778553296417
+    },
+    {
+      "path": "docs/archive/legacy-root/ART-AND-FX.md",
+      "bytes": 3372,
+      "sha256": "c390415dc6361d9abcb264cae907d92d4cc4c2d86d08e4d92c4024b264184ed9",
+      "mode": 420,
+      "mtime_ns": 1790575490395168029
+    },
+    {
+      "path": "docs/archive/legacy-root/CARD-BACK.md",
+      "bytes": 1731,
+      "sha256": "2f8b14cf895ae5ea05112cc159edf3f7cc90d597a7b75b9c2f03081772fb40cd",
+      "mode": 420,
+      "mtime_ns": 1790575490401048829
+    },
+    {
+      "path": "docs/archive/legacy-root/COLLECTOR-TABLE.md",
+      "bytes": 2780,
+      "sha256": "869127bef9162c4c2fa823ac77e0e2f868f64e12de6a1feecdc764fdd36913b8",
+      "mode": 420,
+      "mtime_ns": 1790575490391795024
+    },
+    {
+      "path": "docs/archive/legacy-root/HUD-POLISH.md",
+      "bytes": 4753,
+      "sha256": "970ca2ba39ae68ac6ad37680da9770151a6f8427c133bc571e27d5d2bd311250",
+      "mode": 420,
+      "mtime_ns": 1790575490403441707
+    },
+    {
+      "path": "docs/archive/legacy-root/PHYSICAL-MOTION.md",
+      "bytes": 2754,
+      "sha256": "9761610484698515ab5e525958b10555d228e68fa1a258b77543c67c8806da4b",
+      "mode": 420,
+      "mtime_ns": 1790575490397548282
+    },
+    {
+      "path": "docs/archive/legacy-root/PNG-FRAMES.md",
+      "bytes": 2363,
+      "sha256": "224242b4baebc77700f6848f8c446dce44783093f8689edc229f2cf1ed4c6bbf",
+      "mode": 420,
+      "mtime_ns": 1790575490399965244
+    },
+    {
+      "path": "docs/archive/legacy-root/STORY-MODE.md",
+      "bytes": 7835,
+      "sha256": "bee6d7e52f736c0141f00fd51065a42fc55878c3ebb66a1b34c30a4d2eceecd9",
+      "mode": 420,
+      "mtime_ns": 1790575490393477318
+    },
+    {
+      "path": "docs/archive/legacy-root/UI-BENCHMARKS.md",
+      "bytes": 2239,
+      "sha256": "92afa841c53d59a7460adf5cddc4690cd6301904a2691d886a04ae0938693a36",
+      "mode": 384,
+      "mtime_ns": 1790088917779153317
+    },
+    {
+      "path": "docs/archive/legacy-root/UI-RESEARCH-2026-09.md",
+      "bytes": 13834,
+      "sha256": "a881eb375dd9c0d2f2b7353f8a7b216d357317c9c07dba08d3372d3fafa7d5c9",
+      "mode": 384,
+      "mtime_ns": 1790164168390407181
+    },
+    {
+      "path": "docs/archive/legacy-root/UI-更新紀錄.md",
+      "bytes": 2739,
+      "sha256": "e713c0689a4de0539ca6b5fbe6d09cd378bf80f6cba0f5242214e1571eda567d",
+      "mode": 384,
+      "mtime_ns": 1789995345776300386
+    },
+    {
+      "path": "docs/archive/legacy-root/UNIFIED-ART.md",
+      "bytes": 4259,
+      "sha256": "c1f14449637f2b3e0719e01b29e6cf901e2549944ce41dea52e12d4b9615b75f",
+      "mode": 384,
+      "mtime_ns": 1790173365475921893
+    },
+    {
+      "path": "docs/archive/legacy-root/selector-merge-plan.md",
+      "bytes": 2835,
+      "sha256": "00afda46f98d5160b01e53406e0c6dbcedb1754bd7c9279dbd0023a5abefa144",
+      "mode": 420,
+      "mtime_ns": 1790575490402209538
+    },
+    {
+      "path": "docs/archive/legacy-root/開發交接.md",
+      "bytes": 9423,
+      "sha256": "b60f0cce665f93e54fb76184b949c6fa73e193d76cc9426e72262d03e3a505fc",
+      "mode": 420,
+      "mtime_ns": 1790575490398967826
+    },
+    {
+      "path": "docs/archive/moved-files.json",
+      "bytes": 5963,
+      "sha256": "323e8c8d35d1ed004f51561a2c723d9ed07b6827c0b59cd5ad9b9cbcf2f03568",
+      "mode": 420,
+      "mtime_ns": 1790579919792261950
+    },
+    {
+      "path": "docs/archive/progression-tree.md",
+      "bytes": 10573,
+      "sha256": "7343e845f2d4d4e8fe2bba85d2c4b16e871f718864fda3eecf40f9002aacbe41",
+      "mode": 420,
+      "mtime_ns": 1790575490423538986
+    },
+    {
+      "path": "docs/archive/research/RESEARCH-008.md",
+      "bytes": 11119,
+      "sha256": "b794e97cead9e03d1ac5e91a18df033f1eb734c40a029844d4487024dac73326",
+      "mode": 384,
+      "mtime_ns": 1790580778562480828
+    },
+    {
+      "path": "docs/archive/research/WORKFLOW-EFFICIENCY-003.md",
+      "bytes": 10291,
+      "sha256": "7f947819da2387ad97ca1172ff20a0986e3d127697784995aa7f9cbb1df34cd9",
+      "mode": 420,
+      "mtime_ns": 1790575490441428219
+    },
+    {
+      "path": "docs/archive/research/benchmark-engineering-review.md",
+      "bytes": 11429,
+      "sha256": "80ffcf24f9aa817b828cf4e78576990b6787095567a11e82af50d03baabc4be9",
+      "mode": 420,
+      "mtime_ns": 1790575490444057931
+    },
+    {
+      "path": "docs/archive/research/benchmark-interaction-ui.md",
+      "bytes": 16594,
+      "sha256": "7023ddf6094a26943020a8e37eeeb0b02b8ac63f513614a30b1f324738d4685c",
+      "mode": 384,
+      "mtime_ns": 1790580778560091286
+    },
+    {
+      "path": "docs/archive/research/benchmark-narrative-progression.md",
+      "bytes": 10444,
+      "sha256": "3ebcb91ebedf653c4b68675a1f34685ace2a75ce0bf0244ada48a9e593e76a40",
+      "mode": 420,
+      "mtime_ns": 1790575490440197634
+    },
+    {
+      "path": "docs/archive/research/benchmark-physical-feedback.md",
+      "bytes": 17662,
+      "sha256": "40883adebbfc6b0fe8e19093f81ce16bdeb5b18ad66de8d2355fd788e36eae8c",
+      "mode": 420,
+      "mtime_ns": 1790575490446279393
+    },
+    {
+      "path": "docs/archive/research/benchmark-state-legibility.md",
+      "bytes": 15244,
+      "sha256": "f6921e6876b3739a46b595d600d3df63fee1fc2a9f9dd7ccb57671365b07c30b",
+      "mode": 384,
+      "mtime_ns": 1790580778555644375
+    },
+    {
+      "path": "docs/archive/research/dialogue-interaction-handoff.md",
+      "bytes": 7961,
+      "sha256": "52beea317dc369511e15abdf05e0bcb3687c3589c984a8660e2c4f0e1de8233f",
+      "mode": 384,
+      "mtime_ns": 1790580778557469448
+    },
+    {
+      "path": "docs/archive/story-battle-ui-001-review.md",
+      "bytes": 18859,
+      "sha256": "4c1c144b7fb56c1720e7e91f7764f3b222f7162c202e5c3ba18c84c76a42f209",
+      "mode": 420,
+      "mtime_ns": 1790575490415279057
+    },
+    {
+      "path": "docs/archive/story-battle-ui-001.md",
+      "bytes": 8368,
+      "sha256": "815abac752f6935b2550851d44dcd346a1bdbaf8dea9442cf98b546afe54f72c",
+      "mode": 384,
+      "mtime_ns": 1790580778593758583
+    },
+    {
+      "path": "docs/archive/story-campaign-implementation.md",
+      "bytes": 4822,
+      "sha256": "d330981a54ae4e26bd1334b7bbf4ac26f06320ed82a22172344108395dcd3371",
+      "mode": 384,
+      "mtime_ns": 1790580778595876620
+    },
+    {
+      "path": "docs/archive/story-completion-audit.md",
+      "bytes": 7518,
+      "sha256": "2eb661cbd75355e766a69012ad5309a0392602c10205226bd1cb88c972b47262",
+      "mode": 384,
+      "mtime_ns": 1790580778579947591
+    },
+    {
+      "path": "docs/archive/story-development-plan.md",
+      "bytes": 17850,
+      "sha256": "3e7df7364acaa7d592df620d38c2e1d1a349bbdb368732cf65fe972fd78f4e0f",
+      "mode": 420,
+      "mtime_ns": 1790575490413700722
+    },
+    {
+      "path": "docs/archive/story-energy-implementation.md",
+      "bytes": 6491,
+      "sha256": "3bdb43fcb243eae74f103cfa8a2d7149bc8053ef9f72a87edf328e3950129717",
+      "mode": 384,
+      "mtime_ns": 1790580778577871013
+    },
+    {
+      "path": "docs/archive/story-energy-integration.md",
+      "bytes": 3401,
+      "sha256": "6877e6cf4eae9e4dc3db331911e9871103c979beae422b31823dd6112bd635ba",
+      "mode": 420,
+      "mtime_ns": 1790575490428764993
+    },
+    {
+      "path": "docs/archive/story-energy-rules-review.md",
+      "bytes": 9528,
+      "sha256": "60f0f08fe86495343ca604c0c5401da442a53c5055bbb5253c6f91bb88496fc6",
+      "mode": 384,
+      "mtime_ns": 1790580778604980487
+    },
+    {
+      "path": "docs/archive/story-finale-draft.md",
+      "bytes": 22839,
+      "sha256": "e1322bbea41b723845c4a70cb8b132c6ba6c9e92b2a0f3bb6467319b079e9ae9",
+      "mode": 420,
+      "mtime_ns": 1790575490438488924
+    },
+    {
+      "path": "docs/archive/story-future-lin-draft.md",
+      "bytes": 23342,
+      "sha256": "183be410b1a3a5622089280eb8720799c334a7d7112e01dd12a097994398b8c5",
+      "mode": 384,
+      "mtime_ns": 1790580778575550681
+    },
+    {
+      "path": "docs/archive/story-future-lin-v0.1.md",
+      "bytes": 43943,
+      "sha256": "512143e959be19ae7a0c6025c6ec35b2786e5de813133234fa9dcd2edb0188f4",
+      "mode": 384,
+      "mtime_ns": 1790580778602514736
+    },
+    {
+      "path": "docs/archive/story-gameplay-gap-audit.md",
+      "bytes": 2184,
+      "sha256": "ab92070abac980f2795a2f210a9af410ba540ee2bfafd330ce27fbd103353df1",
+      "mode": 420,
+      "mtime_ns": 1790575490418515478
+    },
+    {
+      "path": "docs/archive/story-layers-implementation.md",
+      "bytes": 4565,
+      "sha256": "d37c20d848fa8917736ca9de58d81c920596f0c20c3a88a1737b36dafca26d33",
+      "mode": 384,
+      "mtime_ns": 1790580778582085212
+    },
+    {
+      "path": "docs/archive/story-puzzle-inventory.md",
+      "bytes": 6524,
+      "sha256": "e2b2d3d7e8ad0955f8ef6cfdb04138ca362ffc02d96c41b2e1a23b512411436b",
+      "mode": 420,
+      "mtime_ns": 1790575490437040463
+    },
+    {
+      "path": "docs/archive/story-relay-playable-content.md",
+      "bytes": 22910,
+      "sha256": "990893e20f00105e8a7a230276641637968598f6cc1088ecc11b562e0600df02",
+      "mode": 384,
+      "mtime_ns": 1790580778607713951
+    },
+    {
+      "path": "docs/archive/story-rescue-interaction-spec.md",
+      "bytes": 3699,
+      "sha256": "4af024a1da03da0d7e7b0e116ec71509aba9fb47530172e4b7e22e6917a7eb13",
+      "mode": 420,
+      "mtime_ns": 1790575490419640730
+    },
+    {
+      "path": "docs/archive/story-search-001.md",
+      "bytes": 10339,
+      "sha256": "42a133c882da1c0bdf082c670043a3bac06e9c29c8111da726d203bae73b23c9",
+      "mode": 420,
+      "mtime_ns": 1790575490424986779
+    },
+    {
+      "path": "docs/archive/ui-carousel-fade-review.md",
+      "bytes": 3104,
+      "sha256": "1d52058931ae1bea5ec9ef17d51da057b8c3e3d9f8291e42dd99882ebd262c12",
+      "mode": 420,
+      "mtime_ns": 1790575490417485810
+    },
+    {
+      "path": "docs/archive/ui-consistency-001.md",
+      "bytes": 3979,
+      "sha256": "1406063b41bec95f668c86e836d20765d88d6ed278adb54072beec70755dd393",
+      "mode": 420,
+      "mtime_ns": 1790575490430286704
+    },
+    {
+      "path": "docs/archive/ui-consistency-002.md",
+      "bytes": 3742,
+      "sha256": "70dc4a5a3b5eda2f586b543dfc4505270536e196696fa445d16973054c48ad0b",
+      "mode": 420,
+      "mtime_ns": 1791366735400837125
+    },
+    {
+      "path": "docs/design/README.md",
+      "bytes": 632,
+      "sha256": "375b0ee2c36162d9aeccc6a2b5c7a2abf580739ac608d97abd3bd190b35051af",
+      "mode": 420,
+      "mtime_ns": 1791558214220202124
+    },
+    {
+      "path": "docs/design/art/ARCHIVE-WALL-ART-KIT.html",
+      "bytes": 209431,
+      "sha256": "df892ad597e757055f02b3b1ce82309247b20a700c41079c56bd4969f9273b49",
+      "mode": 420,
+      "mtime_ns": 1791566675691726710
+    },
+    {
+      "path": "docs/design/art/ART-ARCHIVE-MATERIALS-056-review.md",
+      "bytes": 7676,
+      "sha256": "5ab35c40e807e653ae82bb1be754ad8e1713eecbeab7883d2b5466b33549c3c6",
+      "mode": 420,
+      "mtime_ns": 1791366735370235700
+    },
+    {
+      "path": "docs/design/art/ART-ARCHIVE-MATERIALS-056.md",
+      "bytes": 9143,
+      "sha256": "fdb27b4058eda83733aad54b35bae04d550d61bdc651e753608190945a971cb9",
+      "mode": 420,
+      "mtime_ns": 1791558171767391391
+    },
+    {
+      "path": "docs/design/art/ART-ARCHIVE-UI-053-review.md",
+      "bytes": 6344,
+      "sha256": "ae687949437fc4a3436a8925243bc91877cae676165f5cf2d69a572a1c73ae6b",
+      "mode": 420,
+      "mtime_ns": 1791366735396282673
+    },
+    {
+      "path": "docs/design/art/ART-ARCHIVE-UI-053.md",
+      "bytes": 6472,
+      "sha256": "5f2456b5f6eec6cd0bf5bbf3d452a9fc9bb0bf9fbe69740f34cf65e05e5265ea",
+      "mode": 420,
+      "mtime_ns": 1791566442833229186
+    },
+    {
+      "path": "docs/design/art/ART-MANA-053.md",
+      "bytes": 2754,
+      "sha256": "47ba0945ae76aa7c4d5934f9d6b052f8efd9936e67f541b23a1299d95205dcf9",
+      "mode": 420,
+      "mtime_ns": 1791366890714761156
+    },
+    {
+      "path": "docs/design/art/ART-RECORDER-028.md",
+      "bytes": 10853,
+      "sha256": "6aaa027ab84f857edab2f2d9251be561cda954adaff4becaf93eb14b770946ea",
+      "mode": 384,
+      "mtime_ns": 1791558231054230717
+    },
+    {
+      "path": "docs/design/art/ART-SCENE-052.md",
+      "bytes": 5149,
+      "sha256": "337e15f66eec7c89930c0849843e824d804f6d48d627b1177fc5d692b353fbdf",
+      "mode": 420,
+      "mtime_ns": 1791366735375285188
+    },
+    {
+      "path": "docs/design/art/ART-STORAGE-063-review.md",
+      "bytes": 3619,
+      "sha256": "48492c1af392a5948660e0c50dc2105d4ef842dcfe2b17d97b8f63fe295e0a88",
+      "mode": 420,
+      "mtime_ns": 1791367616335938105
+    },
+    {
+      "path": "docs/design/art/ART-STORAGE-063.md",
+      "bytes": 4960,
+      "sha256": "28efb3be8c6fc50e7908049892d2bb50be46b8b9dadff71b20df454b18f5bde3",
+      "mode": 420,
+      "mtime_ns": 1791558171793576951
+    },
+    {
+      "path": "docs/design/art/ART-UI-021.md",
+      "bytes": 11494,
+      "sha256": "7cc71d1069278df79fb703ca86dfd1f447a1af8cd25db3915bb4f315bf112bb9",
+      "mode": 420,
+      "mtime_ns": 1791558171755603295
+    },
+    {
+      "path": "docs/design/art/CHARACTER-BIBLE-20261011-art-spec.md",
+      "bytes": 22757,
+      "sha256": "5aba31284405684201956030866bec07ae8334962de9b4f63f8e43eac1fae81a",
+      "mode": 420,
+      "mtime_ns": 1791763493001477718
+    },
+    {
+      "path": "docs/design/art/CHARACTER-BIBLE-20261011-canon.md",
+      "bytes": 8635,
+      "sha256": "308980ec6cfd2594fe2c9c57af95545b38080ce7d0c26fdf99754962c20fc6d6",
+      "mode": 420,
+      "mtime_ns": 1791763493001024154
+    },
+    {
+      "path": "docs/design/art/CHARACTER-BIBLE-20261011-production-guide.md",
+      "bytes": 35097,
+      "sha256": "14650816258280057d63d87ad7e0bd4cf426191aeaa7e19abf945db8ae50adac",
+      "mode": 420,
+      "mtime_ns": 1791763493002107523
+    },
+    {
+      "path": "docs/design/art/CHARACTER-BIBLE-20261011.md",
+      "bytes": 2452,
+      "sha256": "e9a46f6dbe8e7aaee6dc1dc619b57cc328c63a28931934dedccf56cbe4235c82",
+      "mode": 420,
+      "mtime_ns": 1791806087660358882
+    },
+    {
+      "path": "docs/design/art/GUN-UNIFY-084-INTEGRATION.md",
+      "bytes": 921,
+      "sha256": "aa0d156461040307639f976ad868a405a1e940cee9509955309f85f802f8f40d",
+      "mode": 420,
+      "mtime_ns": 1791468244455369370
+    },
+    {
+      "path": "docs/design/art/GUN-UNIFY-084-PUZZLE.md",
+      "bytes": 2716,
+      "sha256": "ba0e205bee8cb30a563feea72f01efee367757662f01e2e05ba4f97f5afc8f72",
+      "mode": 420,
+      "mtime_ns": 1791461448636668342
+    },
+    {
+      "path": "docs/design/art/GUN-UNIFY-084.md",
+      "bytes": 1578,
+      "sha256": "261f8880396984c18cae4a9ffeae5577534583d1967be2c0c3e774a72e2b507b",
+      "mode": 420,
+      "mtime_ns": 1791468290564409096
+    },
+    {
+      "path": "docs/design/art/H1-VALVE-080-review.md",
+      "bytes": 1508,
+      "sha256": "7fd0347e5b233026975163820f6bb2586901610905390a4f6bd7ac778033c83a",
+      "mode": 420,
+      "mtime_ns": 1791456856088550936
+    },
+    {
+      "path": "docs/design/art/H1-VALVE-080.md",
+      "bytes": 3017,
+      "sha256": "5806dea86778cea934119194d7c5c0da7a05ac29a990ce19f106344b8e512ecd",
+      "mode": 420,
+      "mtime_ns": 1791456973148863367
+    },
+    {
+      "path": "docs/design/art/H1-VALVE-ACTION-081-review.md",
+      "bytes": 1625,
+      "sha256": "a846119d514682255c50f8c8a2b5fa2415d5b49bca848a2597d4d655ac4d98a9",
+      "mode": 420,
+      "mtime_ns": 1791458364983953968
+    },
+    {
+      "path": "docs/design/art/H1-VALVE-ACTION-081.md",
+      "bytes": 2440,
+      "sha256": "bae8ac1b876cf019f1011a7b1e3090c41e01d44fa1d1a8f6f193ed1697e758fd",
+      "mode": 420,
+      "mtime_ns": 1791458409172673703
+    },
+    {
+      "path": "docs/design/art/HOT-MODE-ART-KIT-GREEN.html",
+      "bytes": 253705,
+      "sha256": "aaee94763154ebc0181c476a80751901388b52f74f375d1f3094ffd8f7cb1725",
+      "mode": 420,
+      "mtime_ns": 1791643288270595067
+    },
+    {
+      "path": "docs/design/art/ITO-CARD-061-review.md",
+      "bytes": 3938,
+      "sha256": "007d29e851127a68d7d0f3b5d6b0c51108e963f8c8b710c3471e8dcbe871ecdd",
+      "mode": 420,
+      "mtime_ns": 1791129386512941228
+    },
+    {
+      "path": "docs/design/art/ITO-CARD-061.md",
+      "bytes": 2904,
+      "sha256": "66d134ea769b647c1bfbe333aecb74198826a8739ef2fbc2c9c2f1061fb4cfc2",
+      "mode": 420,
+      "mtime_ns": 1791129342437514267
+    },
+    {
+      "path": "docs/design/art/ITO-CUTOUT-PROMPT.md",
+      "bytes": 1271,
+      "sha256": "3097cf615e3fa3ddafba8b8f8b274b31f61f13b81bab4d173bfd1e9df7903d1f",
+      "mode": 420,
+      "mtime_ns": 1791119196512122920
+    },
+    {
+      "path": "docs/design/art/MAZE-ART-074-review.md",
+      "bytes": 2633,
+      "sha256": "0454c284cae012206aebde38203f8c86980be07c39331a6f79cecd5861d49298",
+      "mode": 420,
+      "mtime_ns": 1791452857912073956
+    },
+    {
+      "path": "docs/design/art/MAZE-ART-074.md",
+      "bytes": 2337,
+      "sha256": "ddcaa057146ccf041c283fd41f00f372a2782e2fa966d0e08efdb5af963e522a",
+      "mode": 420,
+      "mtime_ns": 1791452879718904802
+    },
+    {
+      "path": "docs/design/art/PLACEHOLDER-ART.md",
+      "bytes": 479,
+      "sha256": "ab4c5db9042f035ac1859c59c6867b28d524e45994fa993370cbff4882775dc8",
+      "mode": 420,
+      "mtime_ns": 1791558171797165733
+    },
+    {
+      "path": "docs/design/art/RANK-ART-KIT.html",
+      "bytes": 904744,
+      "sha256": "39faf0e62b4377a673dcc624fa277bf2ae587975dffe6aeb913a60eff607a860",
+      "mode": 420,
+      "mtime_ns": 1791641674668022709
+    },
+    {
+      "path": "docs/design/art/RANK-FRAME-KIT.html",
+      "bytes": 268984,
+      "sha256": "e104f8cb44618a48653113142afcb10b63c2a61b9012ce1ae36296e03923e785",
+      "mode": 420,
+      "mtime_ns": 1791683805533252724
+    },
+    {
+      "path": "docs/design/art/RIN-WANTED-072-review.md",
+      "bytes": 2299,
+      "sha256": "242e0447dd1db4af9dab3f92f3b6be2aed77f1d6d930f611ce3eb749aff76979",
+      "mode": 420,
+      "mtime_ns": 1791452035895337236
+    },
+    {
+      "path": "docs/design/art/RIN-WANTED-072.md",
+      "bytes": 2376,
+      "sha256": "f9aaedd98db4a10c2a887ac95bf2edc5f521bd2da36dd03ab9392bcce5ac7373",
+      "mode": 420,
+      "mtime_ns": 1791452048394234345
+    },
+    {
+      "path": "docs/design/art/STORY-ART-020-MAGE-REVISION.md",
+      "bytes": 2289,
+      "sha256": "036ff9df0290d45c6077540f630953a794f26b6ce6232d9a5e4d04b432e1ba03",
+      "mode": 384,
+      "mtime_ns": 1790503979435524165
+    },
+    {
+      "path": "docs/design/art/STORY-ART-020-content-review.md",
+      "bytes": 17821,
+      "sha256": "475dcede0744b5bfe9cbaffb921355eaf52048e989f436d31cf0e10bd607c1e3",
+      "mode": 384,
+      "mtime_ns": 1791558171785357513
+    },
+    {
+      "path": "docs/design/art/STORY-ART-020.md",
+      "bytes": 4600,
+      "sha256": "b0ac729b5ee04bc23453b239ed0741c95ad58dd438473f35c161c97ee570c40a",
+      "mode": 384,
+      "mtime_ns": 1791558171779410944
+    },
+    {
+      "path": "docs/design/art/STORY-C3-COMPOSITION-027.md",
+      "bytes": 8962,
+      "sha256": "7831ffd8778027a976ed062acf7f379cd845064dcc7e9ac54a68f0124820c3bd",
+      "mode": 420,
+      "mtime_ns": 1791366735376285344
+    },
+    {
+      "path": "docs/design/art/TANK-ALIGN-20261011.md",
+      "bytes": 3744,
+      "sha256": "8a91ed1909665b64cf79b89837d37557e6e31603d97798857aa59bbb94508d87",
+      "mode": 420,
+      "mtime_ns": 1791732356970370324
+    },
+    {
+      "path": "docs/design/art/WOLF-FACING-078-review.md",
+      "bytes": 1177,
+      "sha256": "2f338239cd1cf668e87ff449a47500d3b3fa3bb829fafa7518d055d5eb65e9a3",
+      "mode": 420,
+      "mtime_ns": 1791454783988084650
+    },
+    {
+      "path": "docs/design/art/WOLF-FACING-078.md",
+      "bytes": 1249,
+      "sha256": "f2ba4a30e267e9e2a16235ffc18e00eb49cd5f224adda5a382067f5724323b11",
+      "mode": 420,
+      "mtime_ns": 1791454828062542640
+    },
+    {
+      "path": "docs/design/art/archive-wall-prompts.json",
+      "bytes": 7149,
+      "sha256": "b15d36904907a82c2a73e570e081800e215f2e798c6e322dcba947153427d5eb",
+      "mode": 420,
+      "mtime_ns": 1791566675692801431
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/abyss-body.webp",
+      "bytes": 355554,
+      "sha256": "ffa96586609743f1072f5275270c5b63114bad14aa2a05bfcce9315d66a2ef20",
+      "mode": 420,
+      "mtime_ns": 1791732202137807998
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/abyss-claw.webp",
+      "bytes": 216092,
+      "sha256": "e35c03ded770ce265ab80756bf6e7636366b77af76d6c499ebe9a25706269d31",
+      "mode": 420,
+      "mtime_ns": 1791732201839341448
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/boss.webp",
+      "bytes": 242330,
+      "sha256": "91d36fbc2f6b25f3615d9dc89cde74f3920dadea2ae2b0b40f1bab879fc26d95",
+      "mode": 420,
+      "mtime_ns": 1791731832652191182
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/control-device.webp",
+      "bytes": 196760,
+      "sha256": "6d648720e6ada71dec1173f6d220df291bad2e654eb69203ff4b7508780e2f13",
+      "mode": 420,
+      "mtime_ns": 1791731833441311972
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/crystal-rat.webp",
+      "bytes": 336702,
+      "sha256": "64af56faaa5ed9447a9c25bc95c7c25780759ec597a4be3e9b5ab86170193de4",
+      "mode": 420,
+      "mtime_ns": 1791732201610170982
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/crystal-wolf.webp",
+      "bytes": 333930,
+      "sha256": "44e08be17b9960e658d095386b20c3d4de90c03371552f6650e8cf5d8baceab3",
+      "mode": 420,
+      "mtime_ns": 1791732201321116361
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/enemy-arms.webp",
+      "bytes": 205544,
+      "sha256": "69e3693827c590bb0612f8760a6f478bb9c64490a20ab328892df2a56ca6e0e3",
+      "mode": 420,
+      "mtime_ns": 1791732202630909218
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/enemy-blade.webp",
+      "bytes": 198766,
+      "sha256": "d73da17e04ee341e1338b75c7feae774f62879bfc25e62d0df60730e11305f3b",
+      "mode": 420,
+      "mtime_ns": 1791732200339978376
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/enemy-gunner.webp",
+      "bytes": 171720,
+      "sha256": "6c3dd882c35e86775794fb6704729d37b15be1d0e465201acfc7aa693bb76cb1",
+      "mode": 420,
+      "mtime_ns": 1791732618606416997
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/enemy-shadow.webp",
+      "bytes": 175498,
+      "sha256": "31293d246ed8772989ccc6869936c5ae4d0ee16075d8a45d151e22edcec52e6b",
+      "mode": 420,
+      "mtime_ns": 1791732201017487275
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/enemy-shield.webp",
+      "bytes": 252460,
+      "sha256": "a05a460329c8e0a4f82b3370a930f50b32dbce4df17240a776f3fa659d52995c",
+      "mode": 420,
+      "mtime_ns": 1791732200805470126
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/eve-duel.webp",
+      "bytes": 296834,
+      "sha256": "fd76f23dfb77d747d2b6242dcdb8385457bbda77e852b738463e8a10a20133bc",
+      "mode": 420,
+      "mtime_ns": 1791732172120095242
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/eve-lab.webp",
+      "bytes": 272934,
+      "sha256": "514092a8c1762f767916c08a778e6d49b3b812bc1902ff8cdce5803ad0aefd03",
+      "mode": 420,
+      "mtime_ns": 1791732171754875127
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/gran-young.webp",
+      "bytes": 235646,
+      "sha256": "9b1159f9e96ca5b1f6ca6f245637375f3e274db7d3f72f6e99ff24967a44a0c0",
+      "mode": 420,
+      "mtime_ns": 1791732170109783567
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/gran.webp",
+      "bytes": 252614,
+      "sha256": "5c80de1aa2e3f83a4e0a0442e2d5df458ee528468cb36e17eb2249698ed8778b",
+      "mode": 420,
+      "mtime_ns": 1791732170373218251
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/griffin.webp",
+      "bytes": 339138,
+      "sha256": "500408e02860fa204868f256dbc7569b333a6add2ac6e006a539309b29ffc7bb",
+      "mode": 420,
+      "mtime_ns": 1791732202411697543
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/herman.webp",
+      "bytes": 187562,
+      "sha256": "d1d559d0c593d994d40d65a430392584aeb03add3c9bb6f40f7a179032e87cc4",
+      "mode": 420,
+      "mtime_ns": 1791732204150722149
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/ito-young.webp",
+      "bytes": 205518,
+      "sha256": "fd6cd14385b8f2fdaa4e4f2fce4f4746018461ce31684287702691462611ed4b",
+      "mode": 420,
+      "mtime_ns": 1791763286393357843
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/ito.webp",
+      "bytes": 227184,
+      "sha256": "64402d930168eb1cb7cfdcf1dd158b457ac87d72937446d651289da327a519a2",
+      "mode": 420,
+      "mtime_ns": 1791763286169477405
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/louis-crystal.webp",
+      "bytes": 261376,
+      "sha256": "e8c15694c7ec1c6e125d00d3d160d097b26b847f90ca703519c1c9c08edbe0d9",
+      "mode": 420,
+      "mtime_ns": 1791731834022922750
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/louis-normal.webp",
+      "bytes": 270440,
+      "sha256": "c1a36ef2b78557fc24242aa3638cac34c6ace2c8fb50d3d2d2bd076e223fab73",
+      "mode": 420,
+      "mtime_ns": 1791731617547431654
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/madel.webp",
+      "bytes": 152868,
+      "sha256": "0dd6d22b658418bbf23ff40343d95dfc97d297b2891ced411b41cac7895410c3",
+      "mode": 420,
+      "mtime_ns": 1791731930340281673
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/narva-adult.webp",
+      "bytes": 255346,
+      "sha256": "f7952d6e07feb7e70c2f213e788eebb9977b802b96175a1c54c56dd3a9f1967b",
+      "mode": 420,
+      "mtime_ns": 1791731616752803377
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/narva-wounded.webp",
+      "bytes": 219796,
+      "sha256": "683b2ca4d045a1cac348b69162c9aeb6174d06124d36c0d600747f9219f3290c",
+      "mode": 420,
+      "mtime_ns": 1791732959970410470
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/narva-young.webp",
+      "bytes": 255902,
+      "sha256": "299813c2c4a1b0cf8609808ab29bcb7d9f73eb7df53e796c9f566fc5fa225703",
+      "mode": 420,
+      "mtime_ns": 1791731616477975606
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/phosphor-infant.webp",
+      "bytes": 319986,
+      "sha256": "7e55792cbca644badf05615028291a4a50fcf4edc183e24db07eee23b590b322",
+      "mode": 420,
+      "mtime_ns": 1791762296714139270
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/phosphor.webp",
+      "bytes": 207608,
+      "sha256": "22a4b6dcd9bf7aac487180e294b15ee753a9fc9a9ba63c313dd16ef0e235b720",
+      "mode": 420,
+      "mtime_ns": 1791732172381265942
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/rin-crystal.webp",
+      "bytes": 330924,
+      "sha256": "81ff5e182109e6f6cf15b4081910f9da2b59f403eac957cd1af56fbab6fc52df",
+      "mode": 420,
+      "mtime_ns": 1791732170949792406
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/rin.webp",
+      "bytes": 287774,
+      "sha256": "2b015df900b6da0c02d9529e334e629f96da6e69bb790c21ef017f0d4e8a53a7",
+      "mode": 420,
+      "mtime_ns": 1791732170654128244
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/ritual-priest.webp",
+      "bytes": 196532,
+      "sha256": "630135a43609f20f759dc0e005663dd8126594ac5b52ef8906273ca58c197406",
+      "mode": 420,
+      "mtime_ns": 1791732822411297176
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/shuo-young.webp",
+      "bytes": 232270,
+      "sha256": "2514192e4853735026407a62d25c3756b4ac8b50888cc1b43e242873d2bd90cd",
+      "mode": 420,
+      "mtime_ns": 1791763286635191356
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/shuo.webp",
+      "bytes": 268190,
+      "sha256": "197034c5de2c4cf23eef6b88978422ccdd35d573d63e676bd10b301c79a96c33",
+      "mode": 420,
+      "mtime_ns": 1791732171485231350
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/weapon-dagger-coin.webp",
+      "bytes": 195044,
+      "sha256": "5e12789119494f837dd41390b5ddd333789ec0a5a03f3bf4d00749a1826cf475",
+      "mode": 420,
+      "mtime_ns": 1791733088679835520
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/weapon-hammer.webp",
+      "bytes": 240322,
+      "sha256": "3b7f5f7166369367c3c0466ebfb43dafe6e373f55ef4afef45d79761aabf192e",
+      "mode": 420,
+      "mtime_ns": 1791762296959460745
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/weapon-pistol-prototype.webp",
+      "bytes": 208970,
+      "sha256": "aa393588e24613835998117e91a6411a2eeecf8ae07fdb7172ef1155b2da6e70",
+      "mode": 420,
+      "mtime_ns": 1791732959611967403
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/weapon-pistol.webp",
+      "bytes": 190666,
+      "sha256": "67c777e7b7c6125d7902ef63c896442064aa9671ded1dc0644ac8696fdb2761a",
+      "mode": 420,
+      "mtime_ns": 1791733088328569397
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/weapon-shield.webp",
+      "bytes": 255798,
+      "sha256": "9d2e84d8748e9c56c4cf4fbbf41308c59d16dec2ef2455869c4780e03fd84108",
+      "mode": 420,
+      "mtime_ns": 1791762546186077150
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/images/weapon-sword.webp",
+      "bytes": 126996,
+      "sha256": "da917a27e718b57e89130b33a437705262bc5a49b85416b1785ac9f35756afaa",
+      "mode": 420,
+      "mtime_ns": 1791733088488391851
+    },
+    {
+      "path": "docs/design/art/character-bible-20261011/index.html",
+      "bytes": 160988,
+      "sha256": "560814d5af28ef064987309cb8e365376da67087309b23c073378736893dc0df",
+      "mode": 420,
+      "mtime_ns": 1791763493003116186
+    },
+    {
+      "path": "docs/design/fx-audio/AUDIO-DARK-051.md",
+      "bytes": 9607,
+      "sha256": "55aae9e0ed7d54449b582df9be794768d2f5a19f4a7f97c71b651f55159d80a7",
+      "mode": 420,
+      "mtime_ns": 1791366735365154171
+    },
+    {
+      "path": "docs/design/fx-audio/AUDIO-DEFAULT-065-review.md",
+      "bytes": 4171,
+      "sha256": "54ea50d1fad361b624d0ed3859f66baa499f7db2c175b5d716e00f2c2f33bf08",
+      "mode": 420,
+      "mtime_ns": 1791369561792202515
+    },
+    {
+      "path": "docs/design/fx-audio/AUDIO-DEFAULT-065.md",
+      "bytes": 2970,
+      "sha256": "7a477d61e9869c9ad551c399dc39d327f7037721ca82d933b15d2d5beb2fb57a",
+      "mode": 420,
+      "mtime_ns": 1791369639219990791
+    },
+    {
+      "path": "docs/design/fx-audio/AUDIO-MIX-061.md",
+      "bytes": 2916,
+      "sha256": "60c86d60d52cad11ea9aeefa790b5dfbd3704c05ad4dd3e71b20d53475d4acb7",
+      "mode": 420,
+      "mtime_ns": 1791293416499781381
+    },
+    {
+      "path": "docs/design/fx-audio/AUDIO-RESTORE-051.md",
+      "bytes": 3001,
+      "sha256": "68dd6b4b541bbf575deb163a3bc1d1c2e774154f6ea1b32d130ffbdb672b59ed",
+      "mode": 420,
+      "mtime_ns": 1791366735388787586
+    },
+    {
+      "path": "docs/design/fx-audio/DUEL-SFX-062.md",
+      "bytes": 2769,
+      "sha256": "7c82e59ffdd759c30030c5b784a3e4e0acd7d80ce4bee173652a00a0e42b9f16",
+      "mode": 384,
+      "mtime_ns": 1791686511868472725
+    },
+    {
+      "path": "docs/design/fx-audio/FX-UI-053.md",
+      "bytes": 7062,
+      "sha256": "47a516c9e73ba2c4da45af778dc0f38e5ae1dc89a5447380aec992c627b0845a",
+      "mode": 420,
+      "mtime_ns": 1791558171777712032
+    },
+    {
+      "path": "docs/design/fx-audio/FX-UI-RESTORE-053.md",
+      "bytes": 4873,
+      "sha256": "ced610140e2cce21ca074b83bb3c0f292e9fcff871508b87e29f957f94965939",
+      "mode": 420,
+      "mtime_ns": 1791558171770723299
+    },
+    {
+      "path": "docs/design/fx-audio/LAB-SHOCK-070-review.md",
+      "bytes": 3052,
+      "sha256": "a3acea7ade4aef6f31f59111e1e5d250d3f2bbd50c68763b9f48686785d26352",
+      "mode": 420,
+      "mtime_ns": 1791451615318222292
+    },
+    {
+      "path": "docs/design/fx-audio/LAB-SHOCK-070.md",
+      "bytes": 2253,
+      "sha256": "f20c3943ceeeca79a9b81dc824adf4eb3d93e79d7623d41e993a7c0fa1148cd0",
+      "mode": 420,
+      "mtime_ns": 1791451626891559058
+    },
+    {
+      "path": "docs/design/fx-audio/SHIELD-RHYTHM-077-review.md",
+      "bytes": 4540,
+      "sha256": "253dab8378d4be2b8939f762d60befbdb735a10db25444d676abf11d5b551248",
+      "mode": 420,
+      "mtime_ns": 1791454543163480150
+    },
+    {
+      "path": "docs/design/fx-audio/SHIELD-RHYTHM-077.md",
+      "bytes": 14174,
+      "sha256": "7c699772fc824718b16102e9ce770f72bf97ae9eb6bb02e17135739eb3313e7b",
+      "mode": 420,
+      "mtime_ns": 1791469818263004209
+    },
+    {
+      "path": "docs/design/fx-audio/STORY-BATTLE-FX-029.md",
+      "bytes": 2319,
+      "sha256": "84b4bcdeee453e0b891ab883712d6946b747cf09405235b1f4f5685024f6a1c0",
+      "mode": 384,
+      "mtime_ns": 1791366735372313136
+    },
+    {
+      "path": "docs/design/project/GITHUB-UPLOAD-064.md",
+      "bytes": 2246,
+      "sha256": "e31eca0fad2ce645c997b40f304253c17641bf8aaa767828274a600d2775f031",
+      "mode": 420,
+      "mtime_ns": 1791369038783730637
+    },
+    {
+      "path": "docs/design/project/PROJECT-CLEANUP-062-review.md",
+      "bytes": 4029,
+      "sha256": "149a546241a44856314c8cc5b64b899a5ad80640a14b7cbbfae467f010622c47",
+      "mode": 420,
+      "mtime_ns": 1791366942221379885
+    },
+    {
+      "path": "docs/design/project/PROJECT-CLEANUP-062.md",
+      "bytes": 6563,
+      "sha256": "15580c17a4fc35e689ee458938b32f3abd40dbded36e1671a63ecabb5904f237",
+      "mode": 420,
+      "mtime_ns": 1791558171764963730
+    },
+    {
+      "path": "docs/design/story/A3-END-073-review.md",
+      "bytes": 2777,
+      "sha256": "70338fa73908b64ec65d96d462a4d426a47293f56d89663d5f34c34ac055b497",
+      "mode": 420,
+      "mtime_ns": 1791452328666825403
+    },
+    {
+      "path": "docs/design/story/A3-END-073.md",
+      "bytes": 2138,
+      "sha256": "fb946f9f2b8a993b6cfc36fdde0f0a572f2fe56ae01fcfeee9c2517d9d932548",
+      "mode": 420,
+      "mtime_ns": 1791452352522170817
+    },
+    {
+      "path": "docs/design/story/ARCHIVE-COPY-20261004.md",
+      "bytes": 2267,
+      "sha256": "e4e2d21746b8a3cda005fc28b82b25a2d2d4c6cc959702197598d3871f0dc6b6",
+      "mode": 420,
+      "mtime_ns": 1791566442831945254
+    },
+    {
+      "path": "docs/design/story/ARCHIVE-WALL-COPY-DRAFT.md",
+      "bytes": 5443,
+      "sha256": "d22556ebe6b946c51e766452db975aa6565b5d4d04c3d2ff03ab85dee21c2c57",
+      "mode": 384,
+      "mtime_ns": 1791567409703256913
+    },
+    {
+      "path": "docs/design/story/C4-ARCHIVE-WALL-086.md",
+      "bytes": 2341,
+      "sha256": "b7650af1c3c20f059ebbc79e6550fa025a7d552a9143449a96960e2757a4d351",
+      "mode": 384,
+      "mtime_ns": 1791632821593318860
+    },
+    {
+      "path": "docs/design/story/C4-COPY-079-review.md",
+      "bytes": 682,
+      "sha256": "f47861ea2ee30bbb7199b0404bfa1eb27d5de10d2f91b945ddbb64688f70ae7e",
+      "mode": 420,
+      "mtime_ns": 1791455200226529728
+    },
+    {
+      "path": "docs/design/story/C4-COPY-079.md",
+      "bytes": 726,
+      "sha256": "dae266cc15bee43a2365b93627aa446497f1b8c7dc74a1d7b2c86b97e9c02fad",
+      "mode": 420,
+      "mtime_ns": 1791455363955598918
+    },
+    {
+      "path": "docs/design/story/C4-SEARCH-RESTORE-085.md",
+      "bytes": 1342,
+      "sha256": "158617623da1fb0fd7ad7d08ce4a12cf8dcba38201e7674639cde83852c6aa9b",
+      "mode": 420,
+      "mtime_ns": 1791563728318102839
+    },
+    {
+      "path": "docs/design/story/COPY-ALIGN-20261004.md",
+      "bytes": 6650,
+      "sha256": "a5e2cbd219bf2e544db8b4b4cc77416490591c747bde160399766fd845fb531a",
+      "mode": 420,
+      "mtime_ns": 1791558171758260705
+    },
+    {
+      "path": "docs/design/story/E3-PARTS-075-review.md",
+      "bytes": 2229,
+      "sha256": "5b78bd713ef7e048c0b204910a52ac2237f71fa9fe75aa8957a0f85b54982465",
+      "mode": 420,
+      "mtime_ns": 1791453292907028765
+    },
+    {
+      "path": "docs/design/story/E3-PARTS-075.md",
+      "bytes": 1438,
+      "sha256": "a5d9154ed63f86bffd60476eed81c80e28014540df8ecc204410d6927f6514c1",
+      "mode": 420,
+      "mtime_ns": 1791453322488890153
+    },
+    {
+      "path": "docs/design/story/HERMAN-COPY-071-review.md",
+      "bytes": 1075,
+      "sha256": "af69b6641652982ed2baaa605dee085c93fae56183c4703293085a2c785ca4a0",
+      "mode": 420,
+      "mtime_ns": 1791451716377820462
+    },
+    {
+      "path": "docs/design/story/HERMAN-COPY-071.md",
+      "bytes": 1054,
+      "sha256": "c579149511371dafd6a483d8ee73b2fad20def1a00c61aa10c0e1d88b39a1fcc",
+      "mode": 420,
+      "mtime_ns": 1791451736264630411
+    },
+    {
+      "path": "docs/design/story/KING-FIRST-082-review.md",
+      "bytes": 2602,
+      "sha256": "51bac9de6a294fbaf618462d8a9d823c1509f4751907f75627f9f800e654fafa",
+      "mode": 420,
+      "mtime_ns": 1791459182789282282
+    },
+    {
+      "path": "docs/design/story/KING-FIRST-082.md",
+      "bytes": 1973,
+      "sha256": "9ee8fbd2ce4a87c90f7935712e030389c6cc00d82b3d22ad55bfc520b00572fe",
+      "mode": 420,
+      "mtime_ns": 1791459324503266706
+    },
+    {
+      "path": "docs/design/story/KING-RATS-COPY-083-review.md",
+      "bytes": 2309,
+      "sha256": "1b18e8d5322f9461509cd6023720f95a40e414ec591ec4c88b7ffff9e0dbad82",
+      "mode": 420,
+      "mtime_ns": 1791459194532086814
+    },
+    {
+      "path": "docs/design/story/KING-RATS-COPY-083.md",
+      "bytes": 1838,
+      "sha256": "2549161ab124b6195877ee60208e1c87db4750ae4e56c37c9d022dd0de3019bb",
+      "mode": 420,
+      "mtime_ns": 1791459324503484622
+    },
+    {
+      "path": "docs/design/story/S2-COPY-076-review.md",
+      "bytes": 2080,
+      "sha256": "983c304bad56cfa9d0d0d9a0bbb6015ae0115588c66497bc7f5e9d9b0d56bdd5",
+      "mode": 420,
+      "mtime_ns": 1791453624867312680
+    },
+    {
+      "path": "docs/design/story/S2-COPY-076.md",
+      "bytes": 1940,
+      "sha256": "0ddb570480927b982f93b1785b600cf8a08b6a359ba54ebef327f4e44c236774",
+      "mode": 420,
+      "mtime_ns": 1791453659620572861
+    },
+    {
+      "path": "docs/design/story/STORY-C4-ARCHIVE-022-框架.md",
+      "bytes": 6695,
+      "sha256": "a11433e0a6d87fc88ffdad8f2362ec7d086c1fbb390be9a0514d504bcc0c9415",
+      "mode": 384,
+      "mtime_ns": 1790582011695347109
+    },
+    {
+      "path": "docs/design/story/STORY-C4-ARCHIVE-022.md",
+      "bytes": 2175,
+      "sha256": "af9ebbe1c5559174d84f5a3587785452cf24cf79894078694715e5931a43a39a",
+      "mode": 420,
+      "mtime_ns": 1790584286906200507
+    },
+    {
+      "path": "docs/design/story/STORY-COMPLETE-019-content.md",
+      "bytes": 37299,
+      "sha256": "01da8fcad41f840bd9b500f9a4823b9c92c20e3d5d6a8f93eb7fbecad7759d22",
+      "mode": 384,
+      "mtime_ns": 1791558231065416148
+    },
+    {
+      "path": "docs/design/story/STORY-COMPLETE-019.md",
+      "bytes": 8541,
+      "sha256": "20394c3774c06d1f4079dcffdf25a9ee43bd9d9f60bc6b35d2151902a9cfd643",
+      "mode": 384,
+      "mtime_ns": 1791366735364112640
+    },
+    {
+      "path": "docs/design/story/STORY-CONDENSE-026.md",
+      "bytes": 6628,
+      "sha256": "acfba38a8f77c8be3e9c4203812119f677d370fd2e3fcae466b207ac3e9b07e2",
+      "mode": 384,
+      "mtime_ns": 1791366735372981546
+    },
+    {
+      "path": "docs/design/story/STORY-FOCUS-DIALOGUE-023.md",
+      "bytes": 14203,
+      "sha256": "8f699b12fd9074cd461c6328c568b144a9dbbea474a0fa40cec535761deb646b",
+      "mode": 420,
+      "mtime_ns": 1791366735371443187
+    },
+    {
+      "path": "docs/design/story/STORY-H2-coin.md",
+      "bytes": 11159,
+      "sha256": "75e02c2c2cf4e0c8d64e2ee21cf7dac8f4fbb8513d64037297891d0dca25f33b",
+      "mode": 384,
+      "mtime_ns": 1791366735366951902
+    },
+    {
+      "path": "docs/design/story/STORY-LINE-069-review.md",
+      "bytes": 1378,
+      "sha256": "999a5545d998be10f19cf92a0e1d7357ac28dbe454bb12646e127f1de3385e2e",
+      "mode": 420,
+      "mtime_ns": 1791451306065035411
+    },
+    {
+      "path": "docs/design/story/STORY-LINE-069.md",
+      "bytes": 1403,
+      "sha256": "87585af94adf3bd9085b8bc998e949977b782c506b73aa6db2c3a1dae53845d5",
+      "mode": 420,
+      "mtime_ns": 1791451318167913474
+    },
+    {
+      "path": "docs/design/story/STORY-NAMES-018.md",
+      "bytes": 1665,
+      "sha256": "cf0b600a329ac1aad7630d7a62cf945b5213b6ccff0ab353c9223bc6bf75205d",
+      "mode": 420,
+      "mtime_ns": 1790334153725304484
+    },
+    {
+      "path": "docs/design/story/STORY-NARVA-025.md",
+      "bytes": 10799,
+      "sha256": "9c8e46c4f18d23dab8614b61955f2054bd7d73c8c42e04ea8ed9222afae99b47",
+      "mode": 384,
+      "mtime_ns": 1791558231058007541
+    },
+    {
+      "path": "docs/design/story/STORY-NIGHT-SOVEREIGN-024.md",
+      "bytes": 15971,
+      "sha256": "8df6fbb8326dd872a8508db974fd7c5ee7cb2bf02ebf86b52e723484b92fd69c",
+      "mode": 420,
+      "mtime_ns": 1791366735369594582
+    },
+    {
+      "path": "docs/design/story/STORY-REWRITE-050-script-1.md",
+      "bytes": 12168,
+      "sha256": "c4df507430084a9bfccac151a5e59b482efb0eda02f417763c26ba3c753f8fe2",
+      "mode": 384,
+      "mtime_ns": 1791025405119595344
+    },
+    {
+      "path": "docs/design/story/STORY-REWRITE-050-script-2.md",
+      "bytes": 15945,
+      "sha256": "f4c2f24778be9695237fbe6121702091cef8b1f3221ea01b52646c8d53cdb314",
+      "mode": 384,
+      "mtime_ns": 1791566442831076078
+    },
+    {
+      "path": "docs/design/story/STORY-REWRITE-050.md",
+      "bytes": 6652,
+      "sha256": "f12906b7f717505e735d2b27d50249e436d0c10429381fecd07544853d78310b",
+      "mode": 384,
+      "mtime_ns": 1791025402290052544
+    },
+    {
+      "path": "docs/design/story/STORY-SECOND-BELL-021-content.md",
+      "bytes": 17759,
+      "sha256": "8be9d31c7c047f2bd251ef6b1920e5c43e944d9b438321fde67e19a91745d0ec",
+      "mode": 384,
+      "mtime_ns": 1790580778546586466
+    },
+    {
+      "path": "docs/design/story/STORY-SECOND-BELL-021.md",
+      "bytes": 5915,
+      "sha256": "84b224a8f3731e8a84eeb17707c3d730d0616ffbffd4601175733e5a0e6c3b29",
+      "mode": 384,
+      "mtime_ns": 1791558171794853323
+    },
+    {
+      "path": "docs/design/story/WORLD-CORE-001.md",
+      "bytes": 6920,
+      "sha256": "5cbccecca48e2756fe3e0b65493e5b1359900c060331179c00d29b5dcf17834f",
+      "mode": 384,
+      "mtime_ns": 1791558171792376620
+    },
+    {
+      "path": "docs/design/story/story-dialogue-content.xlsx",
+      "bytes": 35232,
+      "sha256": "a68fb94a7fcebd7bcaf19a3466f1376c10d49702dca0b4e5978a3f11361ba6f0",
+      "mode": 384,
+      "mtime_ns": 1791033210769914946
+    },
+    {
+      "path": "docs/design/story/story-dialogue-inventory.xlsx",
+      "bytes": 7019,
+      "sha256": "b4e2142181fe65a00549c53bab57e0acc81b68d8a1c612f90496566107647968",
+      "mode": 384,
+      "mtime_ns": 1791033211224248760
+    },
+    {
+      "path": "docs/design/ui/CARD-DROP-040.md",
+      "bytes": 5948,
+      "sha256": "d55b7c8ac6de7cc452ebad5d34ff9c69e92420fa1ea1fe90f2ef8c043d7695e8",
+      "mode": 420,
+      "mtime_ns": 1791366735388128260
+    },
+    {
+      "path": "docs/design/ui/DUEL-LEAVE-068-review.md",
+      "bytes": 3416,
+      "sha256": "32280be767cb6ed00b8acd165929157c3579585a982f17e90a3e2de29173f048",
+      "mode": 420,
+      "mtime_ns": 1791451218317914832
+    },
+    {
+      "path": "docs/design/ui/DUEL-LEAVE-068.md",
+      "bytes": 2232,
+      "sha256": "827798f25fd0349221b02de9b2dfae0966aff4f3ebe8471fa2b2fa829f18b353",
+      "mode": 420,
+      "mtime_ns": 1791451231122618990
+    },
+    {
+      "path": "docs/design/ui/HOT-MODE-090.md",
+      "bytes": 2470,
+      "sha256": "477f693512715d6221c29efa40442f5da50b7d08dd83b2e64a11c40c77279a50",
+      "mode": 420,
+      "mtime_ns": 1791641713028402209
+    },
+    {
+      "path": "docs/design/ui/MOBILE-UI-066-review.md",
+      "bytes": 9668,
+      "sha256": "2d5d214de20e1f37088388ddd54bdb587b8cd01c753290fad5790f1c1e4adf24",
+      "mode": 420,
+      "mtime_ns": 1791372084976936574
+    },
+    {
+      "path": "docs/design/ui/MOBILE-UI-066.md",
+      "bytes": 8505,
+      "sha256": "9c03fc4f8851447b144eea3e56f3a78a09f2099848d7e9b4375edf00b04b5c5d",
+      "mode": 420,
+      "mtime_ns": 1791558171798345564
+    },
+    {
+      "path": "docs/design/ui/RANK-091.md",
+      "bytes": 1462,
+      "sha256": "3cb38dbec3f7cbef496ca02d3e20a84f61ca91987fee726082b0d49d40e13f57",
+      "mode": 420,
+      "mtime_ns": 1791684908504783406
+    },
+    {
+      "path": "docs/design/ui/ROUND-BUTTON-067-review.md",
+      "bytes": 2411,
+      "sha256": "3ea776d6c75f417cdc6a8a9b0705ba8b9e1b13010688a0e5f61ee4d1dbaad85f",
+      "mode": 420,
+      "mtime_ns": 1791450786161579182
+    },
+    {
+      "path": "docs/design/ui/ROUND-BUTTON-067.md",
+      "bytes": 2616,
+      "sha256": "f754e1fe991835a786955208ea4848917443f2aba97861dc934b62ca833c87ed",
+      "mode": 420,
+      "mtime_ns": 1791450838075009622
+    },
+    {
+      "path": "docs/design/ui/SIDEQUEST-UI-054.md",
+      "bytes": 2482,
+      "sha256": "5d9dad76502c10cbee34bb067681b5e15e608d03f4ea774935bafce6352f3670",
+      "mode": 420,
+      "mtime_ns": 1791366735390216113
+    },
+    {
+      "path": "docs/design/ui/STORY-BATTLE-PORTRAIT-087.md",
+      "bytes": 2324,
+      "sha256": "01bac0c6c959a170900d96dc9850308061b7832bc9cbe96e0b27127fb59ffb3a",
+      "mode": 420,
+      "mtime_ns": 1791566707566982929
+    },
+    {
+      "path": "docs/design/ui/STORY-BATTLE-UI-010.md",
+      "bytes": 2227,
+      "sha256": "b2b9d4a364640adfc32351bc0f451c4460d0f7a555221cc73f83def7829b483c",
+      "mode": 384,
+      "mtime_ns": 1791558171783974058
+    },
+    {
+      "path": "docs/design/ui/STORY-BRANCH-MAP-089.md",
+      "bytes": 6853,
+      "sha256": "6a7702e2beab7acd18c72bb9c18db25e545d735189e09dfb39f394b2f12d83c2",
+      "mode": 384,
+      "mtime_ns": 1791638298831670102
+    },
+    {
+      "path": "docs/design/ui/STORY-MOBILE-086.md",
+      "bytes": 2569,
+      "sha256": "b360a37beb08c39a88b5f3a9dcd24c44d8bfaa0d5f5598059bc718fc6daf7877",
+      "mode": 420,
+      "mtime_ns": 1791565196822480987
+    },
+    {
+      "path": "test-results/change-scopes/CHARACTER-ALIGN-20261012-integrate-before.json",
+      "bytes": 105990,
+      "sha256": "fe484a28f35134b12c1e50b512a3d5a26da8034e95fb3bfe492e6825fd92f679",
+      "mode": 420,
+      "mtime_ns": 1791763317802004527
+    },
+    {
+      "path": "test-results/change-scopes/CHARACTER-BIBLE-20261011-doc-before.json",
+      "bytes": 63176,
+      "sha256": "a2ea6704555da0550eebf50c6f80085a5b18c779956803c8612bfd198caeb5bb",
+      "mode": 420,
+      "mtime_ns": 1791732919131931012
+    },
+    {
+      "path": "test-results/change-scopes/TANK-ALIGN-20261011-before.json",
+      "bytes": 83113,
+      "sha256": "ea5ad4961a89632885718d06d015b50dd78c7a44551c7818d43e350265213bd7",
+      "mode": 420,
+      "mtime_ns": 1791730660682401725
+    },
+    {
+      "path": "test-results/change-scopes/TANK-ALIGN-20261011-html-before.json",
+      "bytes": 78629,
+      "sha256": "acd658e46baf6c7989ffc03867a977b2857f40cd1079ab9dc5ee72abd881722c",
+      "mode": 420,
+      "mtime_ns": 1791730846900847081
+    },
+    {
+      "path": "test-results/change-scopes/TANK-ALIGN-20261011-integrate-before.json",
+      "bytes": 79193,
+      "sha256": "8c42dae425e8a89efbbd03eeddc921a51d9609cfccf697efaea10d7e53d51f3a",
+      "mode": 420,
+      "mtime_ns": 1791730828187330514
+    },
+    {
+      "path": "test-results/change-scopes/TANK-ALIGN-20261011-metadata-before.json",
+      "bytes": 88730,
+      "sha256": "2b651dbbe43d62e6a9b694b1ae6865772615eb06b392cbb62fe2edfd1b0a64d1",
+      "mode": 420,
+      "mtime_ns": 1791730695209558737
+    },
+    {
+      "path": "test-results/character-bible-20261011/art-roster.json",
+      "bytes": 24414,
+      "sha256": "afcc931434cd1d4ac6a9554a0a59dab87a468c40c18fa9e7a9e6862006631bf0",
+      "mode": 420,
+      "mtime_ns": 1791763493004257677
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-0.jpg",
+      "bytes": 269370,
+      "sha256": "bb8f738fedd8f0fe8d51ba9413ee743f3c8d0b2906f277e51d2a7e5d04a01948",
+      "mode": 420,
+      "mtime_ns": 1791762285345643424
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-1.jpg",
+      "bytes": 265454,
+      "sha256": "b3aec8a0fd7d048f3fa961a42e963c2df82ee0dc69b8a8825ce46de1e9753e34",
+      "mode": 420,
+      "mtime_ns": 1791762285705271802
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-2.jpg",
+      "bytes": 252067,
+      "sha256": "5d12278fa326448319cc4cad6ac55a103f6de1770829f7024b4e1bf422aa4d5c",
+      "mode": 420,
+      "mtime_ns": 1791762286144821448
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-3.jpg",
+      "bytes": 294324,
+      "sha256": "c9c28884ba7ce370297c7c705414a91e0f71cf1562ba3dcafbc7ac61d6eecd3e",
+      "mode": 420,
+      "mtime_ns": 1791762286618620067
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-4.jpg",
+      "bytes": 300041,
+      "sha256": "de5120da12d92427d7aad5b3715108a758cbe4db1c6af3f709aeb3285f12303e",
+      "mode": 420,
+      "mtime_ns": 1791762287054294844
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-5.jpg",
+      "bytes": 327644,
+      "sha256": "a0b64d0523340c54a2a70fe7a655a988267ff7038d15645cb4a3eaf23a66c9d2",
+      "mode": 420,
+      "mtime_ns": 1791762287564692789
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-6.jpg",
+      "bytes": 281916,
+      "sha256": "52ffaf3566df7942d2c1456da8e2995ccab030ee57fd1e813836eab3715e87b8",
+      "mode": 420,
+      "mtime_ns": 1791762287969313618
+    },
+    {
+      "path": "test-results/character-bible-20261011/audit-contact-7.jpg",
+      "bytes": 70988,
+      "sha256": "cff767aa9a568da054701dc7ca6bca50131fcf15b2d5671d84926f16ec41ff9d",
+      "mode": 420,
+      "mtime_ns": 1791762287989579006
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-a/budget.txt",
+      "bytes": 101,
+      "sha256": "a092b0ba6a570ccb666d0ebdd29fd1ebe0103ecd99dbe5eab8d74187848df5e8",
+      "mode": 420,
+      "mtime_ns": 1791763017691294189
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-a/comparison-initial.jpg",
+      "bytes": 359971,
+      "sha256": "2511cdfa61c13cc56d2a19d02bf895850b81679593873fc95a827d33bb936c5b",
+      "mode": 420,
+      "mtime_ns": 1791762934311585945
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-a/comparison.jpg",
+      "bytes": 438967,
+      "sha256": "d458ff875fc135b8bf969c0ae10515230c7ada60bb73fea18ab81cb913b5e6b0",
+      "mode": 420,
+      "mtime_ns": 1791763017540150843
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-a/delivery.md",
+      "bytes": 1614,
+      "sha256": "5cb255e48f93c614d8b4122ea5dfae47f9d09eb1cbbc68e55ea532d26bc0d159",
+      "mode": 420,
+      "mtime_ns": 1791763059440179410
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-b/budget.txt",
+      "bytes": 101,
+      "sha256": "5eeda39e83ea1f7337dcc2246eba1d77d13b0f3f9f4e3e001ad5501937384315",
+      "mode": 420,
+      "mtime_ns": 1791763142727733264
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-b/comparison.jpg",
+      "bytes": 1285947,
+      "sha256": "ea796c424f9e59149004c0bcdad3376ed3f6d59c7c9a585cdfe5da3ec01aa4ab",
+      "mode": 420,
+      "mtime_ns": 1791763142548495253
+    },
+    {
+      "path": "test-results/character-bible-20261011/batch-b/delivery.json",
+      "bytes": 2094,
+      "sha256": "6c2c6d172550f10e15d9a5305e3df0a559bebecfba26b40d5d616714099a3707",
+      "mode": 420,
+      "mtime_ns": 1791763158996270954
+    },
+    {
+      "path": "test-results/character-bible-20261011/bible-browser-check.cjs",
+      "bytes": 1417,
+      "sha256": "35c945397b144eca9e9ec0e97959df510274ad6203bb46311f9997cd327bfe9b",
+      "mode": 420,
+      "mtime_ns": 1791762964149814324
+    },
+    {
+      "path": "test-results/character-bible-20261011/bible-browser-desktop.png",
+      "bytes": 194484,
+      "sha256": "b8f6eb31a5a0a7be01f1e35359150e008e3ef1f125c771e19b7873d735a96352",
+      "mode": 420,
+      "mtime_ns": 1791762977899599486
+    },
+    {
+      "path": "test-results/character-bible-20261011/bible-browser-loads.json",
+      "bytes": 3967,
+      "sha256": "5fcebb56fae075d8bd2c1ff94b12148dcb434a58a46422364a06e7df3844c36e",
+      "mode": 420,
+      "mtime_ns": 1791762977809795947
+    },
+    {
+      "path": "test-results/character-bible-20261011/bible-browser-mobile-landscape.png",
+      "bytes": 57882,
+      "sha256": "146263e33e513d003dcb8701bca627c1719a4659a1f61e9e01ff217000932281",
+      "mode": 420,
+      "mtime_ns": 1791762977926812356
+    },
+    {
+      "path": "test-results/character-bible-20261011/bible-validation.json",
+      "bytes": 819,
+      "sha256": "07274083ea6a9c33e9ce9e0a92ff323b6074880fdb3f16a93c09dbcb45ad6769",
+      "mode": 420,
+      "mtime_ns": 1791762399773280049
+    },
+    {
+      "path": "test-results/character-bible-20261011/boss-a1-reference.md",
+      "bytes": 2486,
+      "sha256": "585fe86874fb0bf8deaa1bf1443a411249efe76092b58fb15fc06c1f7f486e28",
+      "mode": 420,
+      "mtime_ns": 1791763511993594063
+    },
+    {
+      "path": "test-results/character-bible-20261011/canon.json",
+      "bytes": 7366,
+      "sha256": "3f3ce3e5a4096db0342887c31897e3858d168e65e148f79bd01acf8d729b358e",
+      "mode": 420,
+      "mtime_ns": 1791763493003775032
+    },
+    {
+      "path": "test-results/character-bible-20261011/contact-0.jpg",
+      "bytes": 261776,
+      "sha256": "52a73591b6b8cabdf0ecdaa1023eaf68577707307964de3f49b13e116555dcac",
+      "mode": 420,
+      "mtime_ns": 1791730761871687649
+    },
+    {
+      "path": "test-results/character-bible-20261011/contact-1.jpg",
+      "bytes": 232693,
+      "sha256": "b07e638406387a7df30b3f8eef5c017f2b00aa948a598ac3a848a0428378096f",
+      "mode": 420,
+      "mtime_ns": 1791730762098290801
+    },
+    {
+      "path": "test-results/character-bible-20261011/contact-2.jpg",
+      "bytes": 232709,
+      "sha256": "f6134d3ea947e64f65933300e82bf6d2499818ba61c823c40a0bc7f57ae84d3a",
+      "mode": 420,
+      "mtime_ns": 1791730762307689975
+    },
+    {
+      "path": "test-results/character-bible-20261011/contact-3.jpg",
+      "bytes": 109071,
+      "sha256": "c83b58b5c3d31a67ed001e356b9c470889d3117aa4ddcfa6748d30d54708fd04",
+      "mode": 420,
+      "mtime_ns": 1791730762432014957
+    },
+    {
+      "path": "test-results/character-bible-20261011/engineer-review.md",
+      "bytes": 3838,
+      "sha256": "a7d5a02323f4580c38e40a469c3a2ef0d4e2cf3c3d6bc025a3ea848ca89e85b3",
+      "mode": 420,
+      "mtime_ns": 1791805909429934740
+    },
+    {
+      "path": "test-results/character-bible-20261011/final-delivery.json",
+      "bytes": 1793,
+      "sha256": "5aae712694e63a5dbe98081b885e3bbbf5cd63cc60e6780c184f36f8e12f8917",
+      "mode": 420,
+      "mtime_ns": 1791806087659765699
+    },
+    {
+      "path": "test-results/character-bible-20261011/final-review.html",
+      "bytes": 3662,
+      "sha256": "3034d95a3eefc1fd569bbf3ed70a7c8ceb04e7d13a213e71a9f629b7fd3ace7f",
+      "mode": 420,
+      "mtime_ns": 1791805762765625265
+    },
+    {
+      "path": "test-results/character-bible-20261011/final-runtime-paths.txt",
+      "bytes": 1197,
+      "sha256": "27b383ea9187c45264deafc371aef591ff2829dca69ef6f91741d1e626da02ba",
+      "mode": 420,
+      "mtime_ns": 1791805762764963622
+    },
+    {
+      "path": "test-results/character-bible-20261011/heroes-contact.jpg",
+      "bytes": 208029,
+      "sha256": "410a58d781cf15073b51606089d1f34fdc88b351f95275e3a55a67c30e97479e",
+      "mode": 420,
+      "mtime_ns": 1791732172403765791
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/baseline.json",
+      "bytes": 266,
+      "sha256": "fd6134042dd4737b11b3efbf63cb6ff0b9492349b971e0f2ddcbfa883834b222",
+      "mode": 420,
+      "mtime_ns": 1791762542133634971
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/browser.cjs",
+      "bytes": 965,
+      "sha256": "b22a8b9d2f9e54909aa7ef124c147c3e559d45566b6b12f9b8a9b654b17e9ea5",
+      "mode": 420,
+      "mtime_ns": 1791762658268521085
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/browser.json",
+      "bytes": 986,
+      "sha256": "8a83f7d10b3232058c622fe35b3c8e205874879e5e1aeca18080bb2a3eddf5ba",
+      "mode": 420,
+      "mtime_ns": 1791762663569999771
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/browser.png",
+      "bytes": 508791,
+      "sha256": "6e3803c4db1dbc5ccfaa2ed3d625f2b135e53c4b41cf44eb4b5862d232121f62",
+      "mode": 420,
+      "mtime_ns": 1791762663644872180
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/budget.txt",
+      "bytes": 101,
+      "sha256": "a7700b3a3fb16c4066ab301c3c257ca72079337e0a4074f949f066d522de3b48",
+      "mode": 420,
+      "mtime_ns": 1791762635099884596
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/check.cjs",
+      "bytes": 2510,
+      "sha256": "8a1ab274783c3936a5a0910234a1f44e9898c53187aab0500603e3fc43b90229",
+      "mode": 420,
+      "mtime_ns": 1791762612783296447
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/delivery.md",
+      "bytes": 1545,
+      "sha256": "e15e673ba2c6ef9257b86d4686f2a85ac0e88e8e8ee820a74b277286564e2418",
+      "mode": 420,
+      "mtime_ns": 1791762683028126782
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/preview.html",
+      "bytes": 747,
+      "sha256": "62c2d18fef1faa9dcbe57bb80d3f01f40b7866411be6519d3660fbd246dd4612",
+      "mode": 420,
+      "mtime_ns": 1791762646981798131
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/scope.txt",
+      "bytes": 274,
+      "sha256": "5cdb33de639a1137b5672fa3ac782da8f75ec79f0e819e894ad18f3ddd481175",
+      "mode": 420,
+      "mtime_ns": 1791762551572428797
+    },
+    {
+      "path": "test-results/character-bible-20261011/mapping/vm-check.json",
+      "bytes": 1856,
+      "sha256": "4e150054e620fb5f233efa228bf76a7f8b6be5158dea2c0535ab33b933cf9f3a",
+      "mode": 420,
+      "mtime_ns": 1791762800537487285
+    },
+    {
+      "path": "test-results/character-bible-20261011/portrait-mapping-plan.md",
+      "bytes": 4099,
+      "sha256": "668e1ff52e99ca9e03f5a5a1f688401db3b03c9112347bf15118e3a4d8de97ff",
+      "mode": 420,
+      "mtime_ns": 1791762398118385648
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-audit.json",
+      "bytes": 398140,
+      "sha256": "faac0f8ace3dd67c1626d20d047df47cc220de0405506c26ab0f57082a3b6f9d",
+      "mode": 420,
+      "mtime_ns": 1791762394272553587
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-audit.md",
+      "bytes": 7481,
+      "sha256": "4ee7c5cb9d05690803c14d18de9c55e1ad113a1befff94c227bd4de2523262d0",
+      "mode": 420,
+      "mtime_ns": 1791762394272808659
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-browser-check.cjs",
+      "bytes": 1427,
+      "sha256": "8923271f88f37a43d1b3041b67fefc9e4afd097f5745c0329b4b699769b22934",
+      "mode": 420,
+      "mtime_ns": 1791805762769127778
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-browser-desktop.png",
+      "bytes": 1511603,
+      "sha256": "8a8aaea1decc145160c947444931ead6a1527375482a2a18e570a816a9c55517",
+      "mode": 420,
+      "mtime_ns": 1791805775994028165
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-browser-loads.json",
+      "bytes": 3258,
+      "sha256": "6100f098cb621fac66b71a21ad33a4e5e89a27a66bf1366b88dd9aa57a092a19",
+      "mode": 420,
+      "mtime_ns": 1791805775866258273
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-browser-mobile-landscape.png",
+      "bytes": 352964,
+      "sha256": "0df8b73124abd1a5647045c0d1ffb9880649a3079d49af3ddeeb81b245b36b7b",
+      "mode": 420,
+      "mtime_ns": 1791805776079461224
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-map.json",
+      "bytes": 740492,
+      "sha256": "534b77301fadf0f88e7ff1ac622fbb4bebf04132297600128d793c129abdbb8c",
+      "mode": 420,
+      "mtime_ns": 1791731792110869064
+    },
+    {
+      "path": "test-results/character-bible-20261011/runtime-map.md",
+      "bytes": 41388,
+      "sha256": "132898dac36b986be0d90a7d3fd9d2489d3910de4d53aad3e96f7c7cc0200f2c",
+      "mode": 420,
+      "mtime_ns": 1791731792111882663
+    },
+    {
+      "path": "test-results/character-bible-20261011/state-matrix.json",
+      "bytes": 18165,
+      "sha256": "254b38cb411b5400df63f2cdd049cc7abe3264a7c9133557f7bc932e58fe1dc8",
+      "mode": 420,
+      "mtime_ns": 1791763493007803144
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/audit.json",
+      "bytes": 5815,
+      "sha256": "9b135dcac70d4f8e12317f1c2232b56893b3cb897dd2a0e5f664d960ce5d7cce",
+      "mode": 420,
+      "mtime_ns": 1791730762440336928
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/contact-0.jpg",
+      "bytes": 218126,
+      "sha256": "7f27ada4c20856bfea9fce3a5f04655466601f3344d4213e6b87ce48b9c12c2b",
+      "mode": 420,
+      "mtime_ns": 1791730531987942862
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/contact-1.jpg",
+      "bytes": 290144,
+      "sha256": "65808c4d58347ce97c7f2a7a2623b776dc5896fa2803ca82a4cc754cdb5ac219",
+      "mode": 420,
+      "mtime_ns": 1791730532543850958
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/contact-2.jpg",
+      "bytes": 294312,
+      "sha256": "9fd795bbc6727b62df3b40ea6092aeceafc2302be882a1e1b6f844dfe2354521",
+      "mode": 420,
+      "mtime_ns": 1791730533092834655
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/contact-3.jpg",
+      "bytes": 286328,
+      "sha256": "04a97b006d606c91fb53bda3267467deedede73be434fb57ee657959c27ce85f",
+      "mode": 420,
+      "mtime_ns": 1791730533549078350
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/contact-4.jpg",
+      "bytes": 302385,
+      "sha256": "d9da2c736596e6c755d9c05230572337d6629cdddd72c4f2f81c989f5f944b9d",
+      "mode": 420,
+      "mtime_ns": 1791730534098740749
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/contact-5.jpg",
+      "bytes": 100620,
+      "sha256": "29457eaec0074861c9d7fef4847a651568693847c6a119232d42f2b9291fe090",
+      "mode": 420,
+      "mtime_ns": 1791730534246778113
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/detail-0.jpg",
+      "bytes": 184941,
+      "sha256": "1408e4ca25940f1036140192e4f0ef37d392804dd1bc47ba92a4193ca78375fe",
+      "mode": 420,
+      "mtime_ns": 1791730554274286315
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/detail-1.jpg",
+      "bytes": 238994,
+      "sha256": "71f388f853601b9962784572d8c16c44c5feedbe5736f345f4597ade184e28b0",
+      "mode": 420,
+      "mtime_ns": 1791730554432642257
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/detail-2.jpg",
+      "bytes": 217252,
+      "sha256": "32219369afb7a3ec8de1328afa7f5df052c81ea42eb8b6e4346f0160a2469db7",
+      "mode": 420,
+      "mtime_ns": 1791730554585775577
+    },
+    {
+      "path": "test-results/tank-align-20261011/audit/index.txt",
+      "bytes": 7604,
+      "sha256": "f85db1bed58354b288107df7b921ba20b9f2f8955a05d5b31767a69795a52a91",
+      "mode": 420,
+      "mtime_ns": 1791730534247102860
+    },
+    {
+      "path": "test-results/tank-align-20261011/browser-check.cjs",
+      "bytes": 1339,
+      "sha256": "156e801aa25f3354ae2589c721c490e4c92b5cfc93d57e560111d73c457500fb",
+      "mode": 420,
+      "mtime_ns": 1791730994048825601
+    },
+    {
+      "path": "test-results/tank-align-20261011/browser-desktop.png",
+      "bytes": 11508315,
+      "sha256": "4b4d22730366996a8d23ff808dc565788fc97397cfab45f7e049ab3b13fc0da4",
+      "mode": 420,
+      "mtime_ns": 1791731000610002395
+    },
+    {
+      "path": "test-results/tank-align-20261011/browser-loads.json",
+      "bytes": 1412,
+      "sha256": "50ab4e96ce48e30aaff633e1421707514779d99406cb12c3e73466046986f9d0",
+      "mode": 420,
+      "mtime_ns": 1791730999406777982
+    },
+    {
+      "path": "test-results/tank-align-20261011/browser-mobile-landscape.png",
+      "bytes": 6466680,
+      "sha256": "11d4ba822741c1b7ea6e7a5cc5f7d3cec0eac4c035a7a5eedc046e3d8bcce736",
+      "mode": 420,
+      "mtime_ns": 1791731001216342811
+    },
+    {
+      "path": "test-results/tank-align-20261011/budget.txt",
+      "bytes": 103,
+      "sha256": "67269eb68da0e3ae46616cf0512a0f6a473765436eed1f51f410b7b6384d65b3",
+      "mode": 420,
+      "mtime_ns": 1791730872424725985
+    },
+    {
+      "path": "test-results/tank-align-20261011/comparison.jpg",
+      "bytes": 487377,
+      "sha256": "360124a32ffcb09274a604c50449f4d5e082801bbf9b08ab08eb3f0b80c64d3c",
+      "mode": 420,
+      "mtime_ns": 1791730873040271199
+    },
+    {
+      "path": "test-results/tank-align-20261011/engineer-review.md",
+      "bytes": 2584,
+      "sha256": "f03341e02dde2ff680053bcda53154972b3358af3675bf4b4da0f1c0bb3da8f5",
+      "mode": 420,
+      "mtime_ns": 1791730927176078067
+    },
+    {
+      "path": "test-results/tank-align-20261011/review.html",
+      "bytes": 1854,
+      "sha256": "bce31aef4d04526ae2bbee3ad780107039022bc783438a1bfbff8e37d5f61d6a",
+      "mode": 420,
+      "mtime_ns": 1791730873040501113
+    },
+    {
+      "path": "test-results/tank-align-20261011/runtime-paths.txt",
+      "bytes": 549,
+      "sha256": "96b3f1259b69c1b79c5986b596d389c1c1da960db51e84ad33bc6a078d8be30c",
+      "mode": 420,
+      "mtime_ns": 1791730849622268472
+    }
+  ]
+}
